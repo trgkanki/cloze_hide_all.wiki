@@ -29,7 +29,7 @@ Next, Go to https://apps.trgksoft.com/memorize/ and put all those letters.
 
 It will find an appropriate acronym for the set. In this case we've found an acronym `UPWALL`.
 
-Now create a card like this.
+Now create a card like this. Note that last two alphabets `L` collides, so both are grouped on the cloze card 6.
 
 ![image](https://github.com/user-attachments/assets/055f04e3-2980-4cb9-ab4e-0199c4984d62)
 
