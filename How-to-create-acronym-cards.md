@@ -2,7 +2,7 @@
 
 Some items are better memorized with acronyms. This page shows how to create acronym-based cards.
 
-Imagine we're memorizing indications for phototherapy. Out school lecture lists these indications. (Listed in lexiographic order)
+Imagine we're memorizing indications for phototherapy. Our school lecture lists these indications. (Listed in lexicographic order)
 
 - Atopic dermatitis
 - Cutaneous T-cell lymphoma
